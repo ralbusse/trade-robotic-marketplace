@@ -1,0 +1,11 @@
+{
+  "name": "trade-robotic",
+  "owner": { "name": "TRADE Robotic neoAI GmbH" },
+  "plugins": [
+    {
+      "name": "trade-robotic-marketing",
+      "source": "./plugins/trade-robotic-marketing",
+      "description": "Virtuelle Marketing-Abteilung: 11 Sub-Agents (Strategie, Inhalte, Reichweite/PR, Auswertung) plus Skills für Markenstimme und Compliance."
+    }
+  ]
+}
